@@ -1,0 +1,10 @@
+#Variáveis de ambiente
+.env*
+
+# node_modules
+node_modules/
+
+# Lixo do sistema
+Thumbs.db
+.DS_Store
+desktop.ini
